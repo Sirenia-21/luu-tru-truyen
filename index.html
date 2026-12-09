@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="vi" data-skin="citrus">
+<html lang="vi" data-skin="citrus" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lưu Trữ Truyện</title>
+    <title>Vườn Cam</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Lora (văn học tiếng Việt) & Be Vietnam Pro (giao diện hiện đại) -->
@@ -128,6 +128,122 @@
             --citrus-decor-opacity: 0;
         }
 
+        /* ==================== 5 BỘ GIAO DIỆN ĐÊM ĐỒNG BỘ TÔNG MÀU (TINTED DARK MODE) ==================== */
+        /* 1. Cam Sữa (Đêm - Nâu espresso ấm) */
+        [data-theme="dark"][data-skin="citrus"] {
+            --bg-page: #19120E;
+            --bg-surface: #241A15;
+            --bg-meta: #1F1612;
+            --bg-header: #201712;
+            --bg-btn: #2C2019;
+            --bg-btn-hover: #382820;
+            --accent-color: #E4925D;
+            --accent-soft: rgba(228, 146, 93, 0.25);
+            --border-color: #3D2C23;
+            --border-subtle: #2F221B;
+            --text-main: #F3E8E0;
+            --text-muted: #B8A294;
+            --link-color: #ECA677;
+            --link-hover: #F7C29E;
+            --rel-bg: rgba(228, 146, 93, 0.14);
+            --rel-border: rgba(228, 146, 93, 0.32);
+            --kudos-bg: rgba(228, 146, 93, 0.12);
+            --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.35);
+            --citrus-decor-opacity: 0.7;
+        }
+
+        /* 2. Oải Hương (Đêm - Tím mận sâu dịu mắt) */
+        [data-theme="dark"][data-skin="lavender"] {
+            --bg-page: #16101B;
+            --bg-surface: #22192A;
+            --bg-meta: #1C1423;
+            --bg-header: #1D1525;
+            --bg-btn: #2A1F34;
+            --bg-btn-hover: #352742;
+            --accent-color: #B37ED6;
+            --accent-soft: rgba(179, 126, 214, 0.25);
+            --border-color: #3A2B47;
+            --border-subtle: #2C2036;
+            --text-main: #F1EAF6;
+            --text-muted: #B2A0C2;
+            --link-color: #C79BE3;
+            --link-hover: #DFC0F2;
+            --rel-bg: rgba(179, 126, 214, 0.15);
+            --rel-border: rgba(179, 126, 214, 0.34);
+            --kudos-bg: rgba(179, 126, 214, 0.13);
+            --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.38);
+            --citrus-decor-opacity: 0;
+        }
+
+        /* 3. Bạc Hà (Đêm - Xanh rừng sâu) */
+        [data-theme="dark"][data-skin="matcha"] {
+            --bg-page: #0F1816;
+            --bg-surface: #172522;
+            --bg-meta: #131F1C;
+            --bg-header: #14201E;
+            --bg-btn: #1D2E2A;
+            --bg-btn-hover: #253A35;
+            --accent-color: #69BFA8;
+            --accent-soft: rgba(105, 191, 168, 0.24);
+            --border-color: #283F3A;
+            --border-subtle: #1F322E;
+            --text-main: #E8F2EF;
+            --text-muted: #96B5AD;
+            --link-color: #82CEB9;
+            --link-hover: #A6DFCF;
+            --rel-bg: rgba(105, 191, 168, 0.14);
+            --rel-border: rgba(105, 191, 168, 0.32);
+            --kudos-bg: rgba(105, 191, 168, 0.12);
+            --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.36);
+            --citrus-decor-opacity: 0;
+        }
+
+        /* 4. Anh Đào (Đêm - Nâu hồng rượu trầm) */
+        [data-theme="dark"][data-skin="sakura"] {
+            --bg-page: #1A1015;
+            --bg-surface: #271820;
+            --bg-meta: #21141B;
+            --bg-header: #22151C;
+            --bg-btn: #301E28;
+            --bg-btn-hover: #3C2632;
+            --accent-color: #DF80A3;
+            --accent-soft: rgba(223, 128, 163, 0.24);
+            --border-color: #422935;
+            --border-subtle: #321F28;
+            --text-main: #F6EBF0;
+            --text-muted: #C09FAD;
+            --link-color: #EB9AB8;
+            --link-hover: #F5BDD2;
+            --rel-bg: rgba(223, 128, 163, 0.15);
+            --rel-border: rgba(223, 128, 163, 0.34);
+            --kudos-bg: rgba(223, 128, 163, 0.12);
+            --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.38);
+            --citrus-decor-opacity: 0;
+        }
+
+        /* 5. Mây Xanh (Đêm - Xanh đêm sâu) */
+        [data-theme="dark"][data-skin="sky"] {
+            --bg-page: #0F151E;
+            --bg-surface: #17212F;
+            --bg-meta: #131B27;
+            --bg-header: #141D29;
+            --bg-btn: #1D293B;
+            --bg-btn-hover: #25344A;
+            --accent-color: #73AEE3;
+            --accent-soft: rgba(115, 174, 227, 0.24);
+            --border-color: #293A50;
+            --border-subtle: #1F2D3F;
+            --text-main: #EAF0F7;
+            --text-muted: #96ACC5;
+            --link-color: #8FC0EB;
+            --link-hover: #B5D6F4;
+            --rel-bg: rgba(115, 174, 227, 0.14);
+            --rel-border: rgba(115, 174, 227, 0.32);
+            --kudos-bg: rgba(115, 174, 227, 0.12);
+            --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.38);
+            --citrus-decor-opacity: 0;
+        }
+
         /* ==================== KIỂU CHUNG & BỐ CỤC ==================== */
         * { box-sizing: border-box; }
 
@@ -135,11 +251,16 @@
             background-color: var(--bg-page);
             color: var(--text-main);
             font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-            transition: background-color 0.25s ease, color 0.25s ease;
+            transition: background-color 0.35s ease, color 0.35s ease;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             margin: 0;
+            padding-bottom: 5.5rem; /* Chừa khoảng trống cho thanh dock nổi phía dưới */
+        }
+
+        .ao3-header, .ao3-blurb, .ao3-meta-box, .ao3-btn, .ao3-input, .skin-pill, footer {
+            transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
         }
 
         .font-literary {
@@ -174,7 +295,7 @@
             box-shadow: var(--shadow-soft);
         }
 
-        /* 5 nút chọn giao diện Pastel: nền trắng sáng, viền rõ, chữ tối sắc nét */
+        /* 5 nút chọn giao diện Pastel: nền sáng ở Light Mode, nổi dịu ở Dark Mode */
         .skin-pill {
             display: inline-flex;
             align-items: center;
@@ -183,10 +304,10 @@
             border-radius: 9999px;
             font-size: 0.76rem;
             font-weight: 600;
-            color: #2B211E;
-            background-color: #FFFFFF;
+            color: var(--text-main);
+            background-color: var(--bg-surface);
             border: 1px solid var(--border-color);
-            transition: all 0.18s ease;
+            transition: all 0.2s ease;
             cursor: pointer;
             white-space: nowrap;
         }
@@ -195,16 +316,16 @@
             border-color: var(--accent-color);
         }
         .skin-pill.active {
-            background-color: #FFFFFF;
-            color: #1F1715;
+            background-color: var(--bg-surface);
+            color: var(--text-main);
             border: 2px solid var(--accent-color);
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
         }
         .skin-dot {
             width: 0.65rem;
             height: 0.65rem;
             border-radius: 9999px;
-            border: 1px solid rgba(0, 0, 0, 0.18);
+            border: 1px solid rgba(128, 128, 128, 0.35);
             flex-shrink: 0;
         }
 
@@ -240,10 +361,17 @@
             color: #FFFFFF;
             border-color: var(--accent-color);
         }
+        [data-theme="dark"] .ao3-btn-primary {
+            color: #16101B;
+            font-weight: 600;
+        }
         .ao3-btn-primary:hover:not(:disabled) {
             filter: brightness(1.06);
             color: #FFFFFF;
             background-color: var(--accent-color);
+        }
+        [data-theme="dark"] .ao3-btn-primary:hover:not(:disabled) {
+            color: #16101B;
         }
 
         /* Thẻ tác phẩm (AO3 Work Blurb) */
@@ -379,6 +507,84 @@
             box-shadow: 0 0 0 2px var(--accent-soft);
         }
 
+        /* Thanh công cụ nổi dạng viên thuốc kính mờ (Floating Glassmorphic Dock) */
+        .floating-dock {
+            position: fixed;
+            bottom: max(1rem, env(safe-area-inset-bottom));
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 45;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            padding: 0.38rem 0.55rem;
+            border-radius: 9999px;
+            background-color: rgba(255, 255, 255, 0.82);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            transition: background-color 0.35s ease, border-color 0.35s ease;
+        }
+        [data-theme="dark"] .floating-dock {
+            background-color: rgba(34, 25, 42, 0.78);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+        }
+        [data-theme="dark"][data-skin="citrus"] .floating-dock { background-color: rgba(36, 26, 21, 0.82); }
+        [data-theme="dark"][data-skin="matcha"] .floating-dock { background-color: rgba(23, 37, 34, 0.82); }
+        [data-theme="dark"][data-skin="sakura"] .floating-dock { background-color: rgba(39, 24, 32, 0.82); }
+        [data-theme="dark"][data-skin="sky"] .floating-dock { background-color: rgba(23, 33, 47, 0.82); }
+
+        .dock-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+            height: 2.35rem;
+            min-width: 2.35rem;
+            padding: 0 0.65rem;
+            border-radius: 9999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+        }
+        .dock-btn:hover:not(:disabled) {
+            background-color: var(--accent-soft);
+            color: var(--link-hover);
+        }
+        .dock-btn:active:not(:disabled) {
+            transform: scale(0.94);
+        }
+        .dock-btn:disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
+        }
+        .dock-divider {
+            width: 1px;
+            height: 1.25rem;
+            background-color: var(--border-color);
+            margin: 0 0.1rem;
+        }
+
+        /* Hộp cài đặt nhanh trình đọc nổi phía trên thanh dock */
+        .dock-popover {
+            position: fixed;
+            bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 3.6rem);
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 46;
+            width: min(92vw, 330px);
+            border-radius: 1rem;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+            padding: 0.9rem 1rem;
+        }
+
         /* Họa tiết cành cam mảnh dịu mắt ở góc (chỉ hiện ở Cam Sữa) */
         .citrus-corner-decor {
             position: fixed;
@@ -421,23 +627,35 @@
     <!-- ==================== HEADER + 5 GIAO DIỆN PASTEL ==================== -->
     <header class="ao3-header relative z-20">
         <div class="ao3-container px-4 py-3.5 flex flex-col gap-3">
-            <!-- Hàng 1: Logo + Công tắc Chế độ Tác giả -->
+            <!-- Hàng 1: Logo Vườn Cam + Nút Sáng/Tối + Công tắc Chế độ Tác giả -->
             <div class="flex flex-wrap items-center justify-between gap-2.5">
                 <button onclick="goHome()" class="flex items-center gap-2.5 text-left focus:outline-none group">
-                    <div class="w-9 h-9 rounded-lg flex items-center justify-center shrink-0 border" style="background-color: var(--bg-surface); border-color: var(--border-color); color: var(--accent-color);">
-                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 border" style="background-color: var(--bg-surface); border-color: var(--border-color); color: var(--accent-color);">
+                        <!-- Biểu tượng quả cam tối giản tinh tế -->
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="14" r="7"/>
+                            <path d="M12 7V4"/>
+                            <path d="M12 6.5C13.5 3.8 16.5 3.5 18 4.8C16.8 6.8 14.2 7.2 12 6.5Z" fill="currentColor" fill-opacity="0.22"/>
+                            <path d="M9.5 12.2C10.2 11.4 11.1 11 12 11" stroke-opacity="0.65"/>
                         </svg>
                     </div>
                     <div>
-                        <div class="font-literary font-bold text-base sm:text-lg leading-tight group-hover:underline">Lưu Trữ Truyện</div>
+                        <div class="font-literary font-bold text-lg sm:text-xl leading-tight group-hover:underline">Vườn Cam</div>
                     </div>
                 </button>
 
-                <button id="btn-header-author" onclick="toggleAuthorMode()" class="ao3-btn !rounded-full !text-xs !py-1.5 !px-3">
-                    <span id="author-mode-dot" class="w-2 h-2 rounded-full bg-gray-400"></span>
-                    <span id="author-mode-label">Chế độ Tác giả: Tắt</span>
-                </button>
+                <div class="flex items-center gap-2">
+                    <!-- Nút công tắc Chế độ Sáng / Tối ngay trên Header -->
+                    <button id="btn-header-theme" onclick="toggleDarkMode()" class="ao3-btn !rounded-full !text-xs !py-1.5 !px-3" title="Bật/Tắt Chế độ Tối">
+                        <span id="header-theme-icon" class="text-sm leading-none">🌙</span>
+                        <span id="header-theme-label">Tối</span>
+                    </button>
+
+                    <button id="btn-header-author" onclick="toggleAuthorMode()" class="ao3-btn !rounded-full !text-xs !py-1.5 !px-3">
+                        <span id="author-mode-dot" class="w-2 h-2 rounded-full bg-gray-400"></span>
+                        <span id="author-mode-label">Tác giả: Tắt</span>
+                    </button>
+                </div>
             </div>
 
             <!-- Hàng 2: 5 Nút chọn giao diện Pastel độ tương phản cao -->
@@ -702,10 +920,68 @@
     <footer class="border-t py-6 mt-8 text-center text-xs relative z-10" style="border-color: var(--border-subtle); color: var(--text-muted);">
         <div class="ao3-container px-4">
             <p class="max-w-2xl mx-auto leading-relaxed">
-                <strong style="color: var(--text-main);">Đính chính:</strong> Trang web tạm thời này được sử dụng với mục đích duy nhất là lưu trữ và tổng hợp các tác phẩm do cá nhân chuyển ngữ, không phát tán công khai và hoàn toàn phi lợi nhuận. Không có bất kỳ ý định trục lợi nào từ tác giả gốc hay từ phong cách giao diện tham khảo từ AO3.
+                <strong style="color: var(--text-main);">Đính chính:</strong> Trang web này là không gian lưu trữ tạm thời, được sử dụng với mục đích duy nhất là tổng hợp các tác phẩm do tôi chuyển ngữ, không phát tán công khai và hoàn toàn phi lợi nhuận; không có ý định trục lợi từ tác giả gốc hay giao diện AO3.
             </p>
         </div>
     </footer>
+
+    <!-- ==================== THANH CÔNG CỤ NỔI KÍNH MỜ (FLOATING GLASSMORPHIC DOCK) ==================== -->
+    <div id="dock-reader-popover" class="dock-popover hidden" role="dialog" aria-label="Cài đặt đọc nhanh">
+        <div class="flex items-center justify-between mb-3 pb-2 border-b" style="border-color: var(--border-subtle);">
+            <span class="text-xs font-bold">Cài đặt đọc nhanh</span>
+            <button onclick="toggleDockPopover(false)" class="text-xs px-2 py-0.5 rounded hover:underline" style="color: var(--text-muted);">Đóng</button>
+        </div>
+        <div class="space-y-3 text-xs">
+            <div class="flex items-center justify-between">
+                <span style="color: var(--text-muted);">Cỡ chữ</span>
+                <div class="flex items-center gap-1.5">
+                    <button onclick="adjustFontSize(-1)" class="ao3-btn !py-1 !px-2.5 !text-xs">A-</button>
+                    <span id="dock-font-size-val" class="w-8 text-center font-semibold">17px</span>
+                    <button onclick="adjustFontSize(1)" class="ao3-btn !py-1 !px-2.5 !text-xs">A+</button>
+                </div>
+            </div>
+            <div class="flex items-center justify-between">
+                <span style="color: var(--text-muted);">Giãn dòng</span>
+                <button onclick="cycleLineHeight()" id="dock-line-height-btn" class="ao3-btn !py-1 !px-3 !text-xs">1.85</button>
+            </div>
+            <div class="flex items-center justify-between">
+                <span style="color: var(--text-muted);">Phông chữ</span>
+                <button onclick="toggleReaderFont()" id="dock-reader-font-btn" class="ao3-btn !py-1 !px-3 !text-xs">Lora</button>
+            </div>
+        </div>
+    </div>
+
+    <nav class="floating-dock" aria-label="Thanh công cụ nhanh">
+        <button onclick="goHome()" class="dock-btn" title="Trang chủ">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+            </svg>
+        </button>
+
+        <!-- Cụm nút chỉ hiện khi đang trong Trình đọc truyện -->
+        <div id="dock-reader-controls" class="hidden items-center gap-0.5">
+            <span class="dock-divider"></span>
+            <button id="dock-btn-prev" onclick="stepChapter(-1)" class="dock-btn" title="Chương trước">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button onclick="toggleDockPopover()" class="dock-btn !px-2.5" title="Cỡ chữ & Phông chữ">
+                <span class="font-literary font-bold text-sm">Aa</span>
+            </button>
+            <button id="dock-btn-next" onclick="stepChapter(1)" class="dock-btn" title="Chương sau">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+        </div>
+
+        <span class="dock-divider"></span>
+
+        <button id="dock-btn-theme" onclick="toggleDarkMode()" class="dock-btn" title="Bật/Tắt Chế độ Tối">
+            <span id="dock-theme-icon" class="text-base leading-none">🌙</span>
+        </button>
+
+        <button onclick="scrollToTop()" class="dock-btn" title="Lên đầu trang">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+        </button>
+    </nav>
 
     <!-- ==================== MODAL 1: ĐĂNG / SỬA THÔNG TIN TÁC PHẨM ==================== -->
     <div id="modal-work" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
@@ -914,6 +1190,7 @@
     <script>
         const STORAGE_KEY = 'ao3_pastel_multiwork_v1';
         const SKIN_KEY = 'ao3_pastel_multiwork_skin_v1';
+        const THEME_KEY = 'ao3_pastel_multiwork_theme_v1';
         const LINE_HEIGHTS = [1.65, 1.85, 2.05];
 
         // 4 Tác phẩm mẫu đa dạng thể loại / xếp hạng / trạng thái (nội dung giữ chỗ ngắn gọn)
@@ -1085,6 +1362,7 @@
         const state = {
             works: JSON.parse(JSON.stringify(DEFAULT_WORKS)),
             activeView: 'home', // 'home' | 'work' | 'reader'
+            theme: 'light', // 'light' | 'dark'
             currentWorkId: null,
             currentChapterId: null,
             readMode: 'chapter', // 'chapter' | 'entire'
@@ -1104,6 +1382,11 @@
                 const savedSkin = window.localStorage.getItem(SKIN_KEY);
                 if (savedSkin) applySkinUI(savedSkin);
 
+                const savedTheme = window.localStorage.getItem(THEME_KEY);
+                if (savedTheme === 'dark' || savedTheme === 'light') {
+                    applyThemeUI(savedTheme);
+                }
+
                 const raw = window.localStorage.getItem(STORAGE_KEY);
                 if (raw) {
                     const parsed = JSON.parse(raw);
@@ -1114,17 +1397,7 @@
                 // Nếu sandbox chặn localStorage thì vẫn chạy mượt bằng in-memory state
             }
         }
-
-        function saveLocalState() {
-            try {
-                window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
-                    works: state.works,
-                    lastReadMap: state.lastReadMap
-                }));
-            } catch (e) {}
-        }
-
-        // ==================== 5 GIAO DIỆN PASTEL ====================
+        // ==================== 5 GIAO DIỆN PASTEL & CHẾ ĐỘ TỐI ĐỒNG BỘ TÔNG MÀU ====================
         function applySkinUI(skinName) {
             document.documentElement.setAttribute('data-skin', skinName);
             document.querySelectorAll('[data-skin-btn]').forEach(btn => {
@@ -1137,10 +1410,46 @@
             try { window.localStorage.setItem(SKIN_KEY, skinName); } catch (e) {}
         };
 
+        function applyThemeUI(themeName) {
+            state.theme = themeName;
+            document.documentElement.setAttribute('data-theme', themeName);
+            const isDark = themeName === 'dark';
+            const icon = isDark ? '☀️' : '🌙';
+            const label = isDark ? 'Sáng' : 'Tối';
+
+            const hIcon = document.getElementById('header-theme-icon');
+            const hLabel = document.getElementById('header-theme-label');
+            const dIcon = document.getElementById('dock-theme-icon');
+            if (hIcon) hIcon.textContent = icon;
+            if (hLabel) hLabel.textContent = label;
+            if (dIcon) dIcon.textContent = icon;
+        }
+
+        window.toggleDarkMode = function() {
+            const nextTheme = state.theme === 'dark' ? 'light' : 'dark';
+            applyThemeUI(nextTheme);
+            try { window.localStorage.setItem(THEME_KEY, nextTheme); } catch (e) {}
+            renderCurrentView();
+        };
+
+        window.scrollToTop = function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        window.toggleDockPopover = function(forceState) {
+            const pop = document.getElementById('dock-reader-popover');
+            if (!pop) return;
+            if (typeof forceState === 'boolean') {
+                pop.classList.toggle('hidden', !forceState);
+            } else {
+                pop.classList.toggle('hidden');
+            }
+        };
+
         // ==================== CHẾ ĐỘ TÁC GIẢ ====================
         window.toggleAuthorMode = function() {
             state.authorMode = !state.authorMode;
-            document.getElementById('author-mode-label').textContent = state.authorMode ? 'Chế độ Tác giả: Bật' : 'Chế độ Tác giả: Tắt';
+            document.getElementById('author-mode-label').textContent = state.authorMode ? 'Tác giả: Bật' : 'Tác giả: Tắt';
             document.getElementById('author-mode-dot').style.backgroundColor = state.authorMode ? '#22C55E' : '#9CA3AF';
             document.getElementById('home-author-actions').classList.toggle('hidden', !state.authorMode);
             document.getElementById('work-author-toolbar').classList.toggle('hidden', !state.authorMode);
@@ -1149,11 +1458,21 @@
         };
 
         // ==================== ĐIỀU HƯỚNG VIEW ====================
+        function syncDockForView() {
+            const dockReader = document.getElementById('dock-reader-controls');
+            if (!dockReader) return;
+            const inReader = state.activeView === 'reader';
+            dockReader.classList.toggle('hidden', !inReader);
+            dockReader.classList.toggle('flex', inReader);
+            if (!inReader) toggleDockPopover(false);
+        }
+
         window.goHome = function() {
             state.activeView = 'home';
             document.getElementById('view-home').classList.remove('hidden');
             document.getElementById('view-work').classList.add('hidden');
             document.getElementById('view-reader').classList.add('hidden');
+            syncDockForView();
             updateReadingProgress();
             renderHome();
             window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1167,6 +1486,7 @@
             document.getElementById('view-home').classList.add('hidden');
             document.getElementById('view-work').classList.remove('hidden');
             document.getElementById('view-reader').classList.add('hidden');
+            syncDockForView();
             updateReadingProgress();
             renderWorkPreface();
             window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1177,6 +1497,7 @@
             document.getElementById('view-home').classList.add('hidden');
             document.getElementById('view-work').classList.add('hidden');
             document.getElementById('view-reader').classList.remove('hidden');
+            syncDockForView();
             updateReadingProgress();
             renderReader();
             window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1218,39 +1539,66 @@
         }
 
         function buildAO3BadgeGrid(work) {
-            // 1. Xếp hạng (Rating)
-            const rMap = {
-                General:  { code: 'G', bg: '#D1FAE5', color: '#065F46', title: 'General (Mọi lứa tuổi)' },
-                Teen:     { code: 'T', bg: '#FEF3C7', color: '#92400E', title: 'Teen (13+)' },
-                Mature:   { code: 'M', bg: '#FFEDD5', color: '#9A3412', title: 'Mature (16+)' },
-                Explicit: { code: 'E', bg: '#FFE4E6', color: '#9F1239', title: 'Explicit (18+)' }
+            const isDark = state.theme === 'dark';
+
+            // 1. Xếp hạng (Rating) - Tự động hạ độ chói mượt mà khi ở Chế độ Tối
+            const rMap = isDark ? {
+                General:  { code: 'G', bg: 'rgba(110, 231, 183, 0.16)', color: '#6EE7B7', border: 'rgba(110, 231, 183, 0.3)', title: 'General (Mọi lứa tuổi)' },
+                Teen:     { code: 'T', bg: 'rgba(252, 211, 77, 0.16)',  color: '#FCD34D', border: 'rgba(252, 211, 77, 0.3)',  title: 'Teen (13+)' },
+                Mature:   { code: 'M', bg: 'rgba(253, 186, 116, 0.16)', color: '#FDBA74', border: 'rgba(253, 186, 116, 0.3)', title: 'Mature (16+)' },
+                Explicit: { code: 'E', bg: 'rgba(253, 164, 175, 0.16)', color: '#FDA4AF', border: 'rgba(253, 164, 175, 0.3)', title: 'Explicit (18+)' }
+            } : {
+                General:  { code: 'G', bg: '#D1FAE5', color: '#065F46', border: 'rgba(0,0,0,0.08)', title: 'General (Mọi lứa tuổi)' },
+                Teen:     { code: 'T', bg: '#FEF3C7', color: '#92400E', border: 'rgba(0,0,0,0.08)', title: 'Teen (13+)' },
+                Mature:   { code: 'M', bg: '#FFEDD5', color: '#9A3412', border: 'rgba(0,0,0,0.08)', title: 'Mature (16+)' },
+                Explicit: { code: 'E', bg: '#FFE4E6', color: '#9F1239', border: 'rgba(0,0,0,0.08)', title: 'Explicit (18+)' }
             };
             const r = rMap[work.rating] || rMap.General;
 
             // 2. Cảnh báo (Warning)
             const hasWarning = work.warnings && !work.warnings.toLowerCase().includes('không áp dụng');
-            const wCell = hasWarning
-                ? { code: '!', bg: '#FDE68A', color: '#92400E', title: work.warnings }
-                : { code: '—', bg: '#F3F4F6', color: '#6B7280', title: work.warnings || 'Không áp dụng cảnh báo' };
+            const wCell = isDark
+                ? (hasWarning
+                    ? { code: '!', bg: 'rgba(251, 191, 36, 0.18)', color: '#FCD34D', border: 'rgba(251, 191, 36, 0.3)', title: work.warnings }
+                    : { code: '—', bg: 'rgba(255, 255, 255, 0.06)', color: '#9CA3AF', border: 'rgba(255, 255, 255, 0.12)', title: work.warnings || 'Không áp dụng cảnh báo' })
+                : (hasWarning
+                    ? { code: '!', bg: '#FDE68A', color: '#92400E', border: 'rgba(0,0,0,0.08)', title: work.warnings }
+                    : { code: '—', bg: '#F3F4F6', color: '#6B7280', border: 'rgba(0,0,0,0.08)', title: work.warnings || 'Không áp dụng cảnh báo' });
 
             // 3. Thể loại (Category)
             const catRaw = (work.category || 'Gen').toUpperCase();
-            let cCell = { code: 'G', bg: '#DCFCE7', color: '#166534', title: work.category || 'Gen' };
-            if (catRaw.includes('F/M')) cCell = { code: '♥', bg: '#F3E8FF', color: '#6B21A8', title: work.category };
-            else if (catRaw.includes('M/M')) cCell = { code: '♂', bg: '#DBEAFE', color: '#1E40AF', title: work.category };
-            else if (catRaw.includes('F/F')) cCell = { code: '♀', bg: '#FCE7F3', color: '#9D174D', title: work.category };
+            let cCell = isDark
+                ? { code: 'G', bg: 'rgba(134, 239, 172, 0.15)', color: '#86EFAC', border: 'rgba(134, 239, 172, 0.28)', title: work.category || 'Gen' }
+                : { code: 'G', bg: '#DCFCE7', color: '#166534', border: 'rgba(0,0,0,0.08)', title: work.category || 'Gen' };
+            if (catRaw.includes('F/M')) {
+                cCell = isDark
+                    ? { code: '♥', bg: 'rgba(216, 180, 254, 0.16)', color: '#D8B4FE', border: 'rgba(216, 180, 254, 0.3)', title: work.category }
+                    : { code: '♥', bg: '#F3E8FF', color: '#6B21A8', border: 'rgba(0,0,0,0.08)', title: work.category };
+            } else if (catRaw.includes('M/M')) {
+                cCell = isDark
+                    ? { code: '♂', bg: 'rgba(147, 197, 253, 0.16)', color: '#93C5FD', border: 'rgba(147, 197, 253, 0.3)', title: work.category }
+                    : { code: '♂', bg: '#DBEAFE', color: '#1E40AF', border: 'rgba(0,0,0,0.08)', title: work.category };
+            } else if (catRaw.includes('F/F')) {
+                cCell = isDark
+                    ? { code: '♀', bg: 'rgba(249, 168, 212, 0.16)', color: '#F9A8D4', border: 'rgba(249, 168, 212, 0.3)', title: work.category }
+                    : { code: '♀', bg: '#FCE7F3', color: '#9D174D', border: 'rgba(0,0,0,0.08)', title: work.category };
+            }
 
             // 4. Trạng thái (Status)
-            const sCell = work.status === 'completed'
-                ? { code: '✓', bg: '#BBF7D0', color: '#166534', title: 'Đã hoàn thành' }
-                : { code: '…', bg: '#E0F2FE', color: '#075985', title: 'Đang tiến hành' };
+            const sCell = isDark
+                ? (work.status === 'completed'
+                    ? { code: '✓', bg: 'rgba(134, 239, 172, 0.16)', color: '#86EFAC', border: 'rgba(134, 239, 172, 0.3)', title: 'Đã hoàn thành' }
+                    : { code: '…', bg: 'rgba(125, 211, 252, 0.16)', color: '#7DD3FC', border: 'rgba(125, 211, 252, 0.3)', title: 'Đang tiến hành' })
+                : (work.status === 'completed'
+                    ? { code: '✓', bg: '#BBF7D0', color: '#166534', border: 'rgba(0,0,0,0.08)', title: 'Đã hoàn thành' }
+                    : { code: '…', bg: '#E0F2FE', color: '#075985', border: 'rgba(0,0,0,0.08)', title: 'Đang tiến hành' });
 
             return `
                 <div class="ao3-badge-grid" aria-label="Huy hiệu AO3">
-                    <span class="ao3-badge-cell" style="background:${r.bg}; color:${r.color};" title="${escapeHTML(r.title)}">${r.code}</span>
-                    <span class="ao3-badge-cell" style="background:${wCell.bg}; color:${wCell.color};" title="${escapeHTML(wCell.title)}">${wCell.code}</span>
-                    <span class="ao3-badge-cell" style="background:${cCell.bg}; color:${cCell.color};" title="${escapeHTML(cCell.title)}">${cCell.code}</span>
-                    <span class="ao3-badge-cell" style="background:${sCell.bg}; color:${sCell.color};" title="${escapeHTML(sCell.title)}">${sCell.code}</span>
+                    <span class="ao3-badge-cell" style="background:${r.bg}; color:${r.color}; border-color:${r.border};" title="${escapeHTML(r.title)}">${r.code}</span>
+                    <span class="ao3-badge-cell" style="background:${wCell.bg}; color:${wCell.color}; border-color:${wCell.border};" title="${escapeHTML(wCell.title)}">${wCell.code}</span>
+                    <span class="ao3-badge-cell" style="background:${cCell.bg}; color:${cCell.color}; border-color:${cCell.border};" title="${escapeHTML(cCell.title)}">${cCell.code}</span>
+                    <span class="ao3-badge-cell" style="background:${sCell.bg}; color:${sCell.color}; border-color:${sCell.border};" title="${escapeHTML(sCell.title)}">${sCell.code}</span>
                 </div>
             `;
         }
@@ -1427,7 +1775,13 @@
             btnFirst.textContent = savedCh ? `Đọc tiếp (Ch. ${savedCh.chapterNumber || 1})` : 'Đọc từ đầu';
 
             // Metadata
-            const rStyles = {
+            const isDark = state.theme === 'dark';
+            const rStyles = isDark ? {
+                General:  'background:rgba(110,231,183,0.16); color:#6EE7B7; border:1px solid rgba(110,231,183,0.32);',
+                Teen:     'background:rgba(252,211,77,0.16); color:#FCD34D; border:1px solid rgba(252,211,77,0.32);',
+                Mature:   'background:rgba(253,186,116,0.16); color:#FDBA74; border:1px solid rgba(253,186,116,0.32);',
+                Explicit: 'background:rgba(253,164,175,0.16); color:#FDA4AF; border:1px solid rgba(253,164,175,0.32);'
+            } : {
                 General:  'background:#D1FAE5; color:#065F46; border:1px solid #86EFAC;',
                 Teen:     'background:#FEF3C7; color:#92400E; border:1px solid #FDE047;',
                 Mature:   'background:#FFEDD5; color:#9A3412; border:1px solid #FDBA74;',
@@ -1588,18 +1942,26 @@
 
         window.cycleLineHeight = function() {
             state.readerLineHeightIndex = (state.readerLineHeightIndex + 1) % LINE_HEIGHTS.length;
-            document.getElementById('btn-line-height').textContent = LINE_HEIGHTS[state.readerLineHeightIndex].toFixed(2);
+            const val = LINE_HEIGHTS[state.readerLineHeightIndex].toFixed(2);
+            document.getElementById('btn-line-height').textContent = val;
+            const dockLh = document.getElementById('dock-line-height-btn');
+            if (dockLh) dockLh.textContent = val;
             applyReaderTypography();
         };
 
         window.toggleReaderFont = function() {
             state.readerFontFamily = state.readerFontFamily === 'serif' ? 'sans' : 'serif';
-            document.getElementById('btn-reader-font').textContent = state.readerFontFamily === 'serif' ? 'Lora' : 'Sans';
+            const label = state.readerFontFamily === 'serif' ? 'Lora' : 'Sans';
+            document.getElementById('btn-reader-font').textContent = label;
+            const dockFont = document.getElementById('dock-reader-font-btn');
+            if (dockFont) dockFont.textContent = label;
             applyReaderTypography();
         };
 
         function applyReaderTypography() {
             const lh = LINE_HEIGHTS[state.readerLineHeightIndex];
+            const dockSize = document.getElementById('dock-font-size-val');
+            if (dockSize) dockSize.textContent = `${state.readerFontSize}px`;
             document.querySelectorAll('.ao3-prose').forEach(el => {
                 el.style.fontSize = `${state.readerFontSize}px`;
                 el.style.lineHeight = lh;
@@ -1657,6 +2019,11 @@
                 document.getElementById('btn-prev-bottom').disabled = !hasPrev;
                 document.getElementById('btn-next-top').disabled = !hasNext;
                 document.getElementById('btn-next-bottom').disabled = !hasNext;
+
+                const dockPrev = document.getElementById('dock-btn-prev');
+                const dockNext = document.getElementById('dock-btn-next');
+                if (dockPrev) dockPrev.disabled = !hasPrev;
+                if (dockNext) dockNext.disabled = !hasNext;
 
                 bodyEl.innerHTML = buildChapterBlockHTML(ch);
             }
@@ -2170,6 +2537,7 @@
         // Khởi chạy tức thì (100% Local-First)
         window.addEventListener('DOMContentLoaded', () => {
             loadLocalState();
+            syncDockForView();
             renderHome();
         });
     </script>
